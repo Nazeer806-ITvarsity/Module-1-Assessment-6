@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Board Boys</title>
+    <link rel="stylesheet" href="contactstyle.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Board Boys</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <button class="signin-button" onclick="location.href='signin.html'">Sign In</button>
+        </nav>
+    </header>
+
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+        <p>Have questions? We'd love to hear from you!</p>
+        
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="subject">Subject:</label>
+            <input type="text" id="subject" name="subject" required>
+            
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            
+            <button type="submit" class="submit-button">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+            <h3>Other Ways to Reach Us</h3>
+            <p><b>Email:</b> support@boardboys.com</p>
+            <p><b>Phone:</b> (555) 123-4567</p>
+            <p><b>Hours:</b> Mon-Fri 9AM-6PM EST</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Board Boys. All rights reserved.</p>
+    </footer>
+</body>
+</html>
